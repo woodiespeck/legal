@@ -16,7 +16,7 @@ https://woodiespeck.github.io/legal/{アプリ名}/terms-of-service/
 |---|---|---|---|
 | famirista（ファミリスタ） | [リンク](https://woodiespeck.github.io/legal/famirista/privacy-policy/) | [リンク](https://woodiespeck.github.io/legal/famirista/terms-of-service/) | [リンク](https://woodiespeck.github.io/legal/famirista/support/) |
 | collection-app（コレボックス） | [リンク](https://woodiespeck.github.io/legal/collection-app/privacy-policy/) | [リンク](https://woodiespeck.github.io/legal/collection-app/terms-of-service/) | — |
-| kondate-cart（こんだてカート） | [リンク](https://woodiespeck.github.io/legal/kondate-cart/privacy-policy/) | — | — |
+| kondate-cart（こんだてカート） | [リンク](https://woodiespeck.github.io/legal/kondate-cart/privacy-policy/) | [リンク](https://woodiespeck.github.io/legal/kondate-cart/terms-of-service/) | — |
 
 サポートページは App Store Connect の「サポートURL」（必須項目）に登録する。
 
